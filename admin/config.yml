@@ -41,8 +41,8 @@ collections:
         file: "content/events.json"
         fields:
           - { label: "Events", name: "events", widget: "list", fields: [
-              { label: "Day (e.g. 27)", name: "day", widget: "string" },
-              { label: "Month (e.g. Jul)", name: "month", widget: "string" },
+              { label: "Day (e.g. 27)", name: "day", widget: "string", hint: "A date number like 27 looks best. Short day names like SUN also work." },
+              { label: "Month (e.g. Jul)", name: "month", widget: "string", hint: "Only the first 3 letters are shown." },
               { label: "Title", name: "title", widget: "string" },
               { label: "Description", name: "description", widget: "string" },
               { label: "Time (e.g. 9:00 AM)", name: "time", widget: "string" }
